@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Water Me Clean</string>
+
+    <string name="app_title">Water your plants</string>
+
+    <string name="plant_name_monstera">Monstera</string>
+    <string name="plant_name_ficus">Ficus</string>
+    <string name="plant_name_cactus">Cactus</string>
+
+    <string name="water_interval_daily">Water every day</string>
+    <string name="water_interval_every_3_days">Water every 3 days</string>
+    <string name="water_interval_weekly">Water once a week</string>
+
+    <string name="water_button">Remind me</string>
+
+    <string name="notification_channel_name">Water reminders</string>
+    <string name="notification_channel_description">
+        Notifications reminding you to water your plants.
+    </string>
+    <string name="notification_title">Water reminder</string>
+    <!-- ⬇️ NO apostrophes, NO %1$s, NO weird characters -->
+    <string name="notification_body">Time to water your plant.</string>
+</resources>
